@@ -1,0 +1,23 @@
+{
+  "source": "Project 2 cleaned_orders.csv",
+  "dataset_provenance": "Synthetic practice retail-orders dataset; not supplied by DecodeLabs.",
+  "rows": 250,
+  "columns": [
+    "Order_ID",
+    "Customer",
+    "City",
+    "Order_Date",
+    "Product",
+    "Quantity",
+    "Unit_Price",
+    "Status",
+    "Customer_Age"
+  ],
+  "unique_order_ids": 250,
+  "duplicate_order_ids": 0,
+  "missing_cells": 0,
+  "revenue_definition": "Quantity * Unit_Price",
+  "calculated_total_revenue": 971953.14,
+  "sql_engine": "SQLite",
+  "queries_executed": 12
+}

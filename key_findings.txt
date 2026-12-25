@@ -1,0 +1,7 @@
+- The dataset contains 250 order records and 250 unique Order_ID values.
+- Calculated revenue (Quantity × Unit_Price) across all rows is 971,953.14.
+- The highest-revenue product label is Soundwave, with 218,745.09 in calculated revenue.
+- The highest-revenue raw city label is Bengaluru, with 177,356.60.
+- Order status counts: Delivered: 70, Shipped: 67, Cancelled: 64, Processing: 49.
+- City names are grouped exactly as stored. Variants such as Mumbai/mumbai/BOM and Pondicherry/Puducherry may represent the same location; standardize them before making city-level business claims.
+- Revenue is an analytical calculation (Quantity × Unit_Price), not a supplied revenue field. It assumes each row represents one order line.
